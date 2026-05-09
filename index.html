@@ -1,233 +1,266 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agência Criativa Web</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?
-family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
-rel="stylesheet">
+  <title>Agência Criativa Web</title>
 
-<link rel="stylesheet" href="estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
 
-<div class="bg-glow glow1"></div>
-<div class="bg-glow glow2"></div>
+  <div class="background-glow background-glow--left"></div>
+  <div class="background-glow background-glow--right"></div>
 
-<header>
-<div class="logo">
-<span>AGÊNCIA</span> CRIATIVA WEB
-</div>
-<nav>
-<ul class="nav-links">
-<li><a href="#home">Home</a></li>
-<li><a href="#sobre">Sobre</a></li>
-<li><a href="#servicos">Serviços</a></li>
-<li><a href="#depoimentos">Depoimentos</a></li>
-<li><a href="#contato">Contato</a></li>
-</ul>
-</nav>
-</header>
+  <!-- HEADER -->
+  <header class="header">
 
-<section id="home" class="hero">
-<div class="hero-text">
-<h1>
- Transformamos Ideias em <span>Experiências Digitais</span>
-</h1>
-<p>
- Criamos designs futuristas, websites modernos e experiências
-digitais de alto impacto para marcas que desejam se destacar.
-</p>
-<div class="hero-buttons">
-<a href="#servicos" class="btn-primary">Nossos Serviços</a>
-<a href="#contato" class="btn-secondary">Fale Conosco</a>
-</div>
-</div>
-<div class="hero-image">
-<img
-src="https://images.unsplash.com/photo-1516321318423-
-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
-srcset="
- https://images.unsplash.com/photo-1516321318423-f06f85e504b3?
-q=80&w=600&auto=format&fit=crop 600w,
- https://images.unsplash.com/photo-1516321318423-f06f85e504b3?
-q=80&w=1200&auto=format&fit=crop 1200w"
-sizes="(max-width: 768px) 100vw, 50vw"
-alt="Agência Digital Futurista"
->
-</div>
-</section>
+    <div class="header__logo">
+      <span>AGÊNCIA</span> CRIATIVA WEB
+    </div>
 
-<section id="sobre" class="sobre section-container">
-<div class="section-title">
-<h2>Sobre Nós</h2>
-<div class="line"></div>
-</div>
-<div class="sobre-content">
-<div class="sobre-text">
-<p>
- Somos uma agência criativa especializada em
-desenvolvimento web, branding e design digital futurista.
-</p>
-<p>
- Nossa missão é criar experiências visuais impactantes que
-unem tecnologia, elegância e inovação.
-</p>
-<div class="sobre-cards">
-<div class="mini-card">
-<h3>+150</h3>
-<p>Projetos</p>
-</div>
-<div class="mini-card">
-<h3>98%</h3>
-<p>Satisfação</p>
-</div>
-<div class="mini-card">
-<h3>24h</h3>
-<p>Suporte</p>
-</div>
-</div>
-</div>
-<div class="sobre-image">
-<img
-src="https://images.unsplash.com/photo-1498050108023-
-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
-srcset="
- https://images.unsplash.com/photo-1498050108023-
-c5249f4df085?q=80&w=600&auto=format&fit=crop 600w,
- https://images.unsplash.com/photo-1498050108023-
-c5249f4df085?q=80&w=1200&auto=format&fit=crop 1200w"
-sizes="(max-width: 768px) 100vw, 50vw"
-alt="Equipe Criativa"
->
-</div>
-</div>
-</section>
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
 
-<section id="servicos" class="servicos section-container">
-<div class="section-title">
-<h2>Nossos Serviços</h2>
-<div class="line"></div>
-</div>
-<div class="servicos-grid">
-<div class="service-card">
-<img src="https://images.unsplash.com/photo-1460925895917-
-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="Design Gráfico">
-<h3>Design Gráfico</h3>
-<p>
- Identidade visual moderna, criativa e memorável para sua
-marca.
-</p>
-</div>
-<div class="service-card">
-  <img src="https://images.unsplash.com/
-photo-1559028012-481c04fa702d?q=80&w=1000&auto=format&fit=crop"
-alt="Desenvolvimento Web">
-<h3>Desenvolvimento Web</h3>
-<p>
- Sites modernos, rápidos, responsivos e altamente
-profissionais.
-</p>
-</div>
-<div class="service-card">
-<img src="https://images.unsplash.com/
-photo-1522542550221-31fd19575a2d?q=80&w=1000&auto=format&fit=crop"
-alt="Branding">
-<h3>Branding</h3>
-<p>
- Construção estratégica da identidade e posicionamento da
-marca.
-</p>
-</div>
-<div class="service-card">
-<img src="https://images.unsplash.com/
-photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop"
-alt="Marketing Digital">
-<h3>Marketing Digital</h3>
-<p>
- Estratégias inteligentes para aumentar sua presença
-online.
-</p>
-</div>
-<div class="service-card">
-<img src="https://images.unsplash.com/photo-1504384308090-
-c894fdcc538d?q=80&w=1000&auto=format&fit=crop" alt="UX UI Design">
-<h3>UX/UI Design</h3>
-<p>
- Interfaces elegantes focadas na experiência do usuário.
-</p>
-</div>
-<div class="service-card">
-<img src="https://images.unsplash.com/
-photo-1451187580459-43490279c0fa?q=80&w=1000&auto=format&fit=crop"
-alt="Automação">
-<h3>Automação</h3>
-<p>
- Soluções digitais inteligentes para otimizar processos.
-</p>
-</div>
-</section>
+  </header>
 
-<section id="depoimentos" class="depoimentos section-container">
-<div class="section-title">
-<h2>Depoimentos</h2>
-<div class="line"></div>
-</div>
-<div class="depoimentos-grid">
-<div class="depoimento-card">
-<p>
- “A melhor experiência que já tivemos com uma agência
-digital. O resultado superou totalmente nossas expectativas.”
-</p>
-<h4>— Mariana Costa</h4>
-</div>
-<div class="depoimento-card">
-<p>
- “O site ficou extremamente moderno e profissional. Nossa
-marca ganhou outra identidade.”
-</p>
-<h4>— Lucas Fernandes</h4>
-</div>
-<div class="depoimento-card">
-<p>
- “Equipe criativa, rápida e extremamente talentosa.
-Recomendo sem dúvidas.”
-</p>
-<h4>— Rafael Mendes</h4>
-</div>
-</div>
-</section>
+  <!-- HERO -->
+  <section id="home" class="hero">
 
-<section id="contato" class="contato section-container">
-<div class="section-title">
-<h2>Contato</h2>
-<div class="line"></div>
-</div>
-<div class="contato-container">
-<div class="info-contato">
-<h3>Vamos criar algo incrível?</h3>
-<p> Fortaleza - CE</p>
-<p> (88) 999635-7856</p>
-<p>✉ contato@agenciacriativa.com</p>
-</div>
-<form class="formulario">
-<input type="text" placeholder="Seu nome" required>
-<input type="email" placeholder="Seu e-mail" required>
-<textarea placeholder="Sua mensagem" required></textarea>
-<button type="submit">Enviar Mensagem</button>
-</form>
-</div>
-</section>
+    <div class="hero__content">
 
-<footer>
-<p>© 2026 Agência Criativa Web • Todos os direitos reservados</p>
-<p>Criado por Rennaly sousa</p>
-</footer>
+      <div class="hero__text">
 
+        <h1 class="hero__title">
+          Transformamos Ideias em
+          <span>Experiências Digitais</span>
+        </h1>
+
+        <p class="hero__description">
+          Criamos designs futuristas, websites modernos e experiências digitais de alto impacto para marcas que desejam se destacar.
+        </p>
+
+        <div class="hero__buttons">
+
+          <a href="#servicos" class="button button--primary">
+            Nossos Serviços
+          </a>
+
+          <a href="#contato" class="button button--secondary">
+            Fale Conosco
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero__image">
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+          alt="Agência Digital"
+        >
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+
+    <div class="section__title">
+      <h2>Sobre Nós</h2>
+      <div class="section__line"></div>
+    </div>
+
+    <div class="about">
+
+      <div class="about__text">
+
+        <p>
+          Somos uma agência criativa especializada em desenvolvimento web, branding e design digital futurista.
+        </p>
+
+        <p>
+          Nossa missão é criar experiências visuais impactantes que unem tecnologia, elegância e inovação.
+        </p>
+
+        <div class="about__cards">
+
+          <div class="stats-card">
+            <h3>+150</h3>
+            <p>Projetos</p>
+          </div>
+
+          <div class="stats-card">
+            <h3>98%</h3>
+            <p>Satisfação</p>
+          </div>
+
+          <div class="stats-card">
+            <h3>24h</h3>
+            <p>Suporte</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="about__image">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+          alt="Equipe Criativa"
+        >
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="section">
+
+    <div class="section__title">
+      <h2>Nossos Serviços</h2>
+      <div class="section__line"></div>
+    </div>
+
+    <div class="services">
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="Design">
+        <h3>Design Gráfico</h3>
+        <p>Identidade visual moderna, criativa e memorável para sua marca.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=1000&auto=format&fit=crop" alt="Web">
+        <h3>Desenvolvimento Web</h3>
+        <p>Sites modernos, rápidos, responsivos e profissionais.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1000&auto=format&fit=crop" alt="Branding">
+        <h3>Branding</h3>
+        <p>Construção estratégica da identidade da marca.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop" alt="Marketing">
+        <h3>Marketing Digital</h3>
+        <p>Estratégias inteligentes para aumentar sua presença online.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1000&auto=format&fit=crop" alt="UX UI">
+        <h3>UX/UI Design</h3>
+        <p>Interfaces elegantes focadas na experiência do usuário.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1000&auto=format&fit=crop" alt="Automação">
+        <h3>Automação</h3>
+        <p>Soluções digitais inteligentes para otimizar processos.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section">
+
+    <div class="section__title">
+      <h2>Depoimentos</h2>
+      <div class="section__line"></div>
+    </div>
+
+    <div class="testimonials">
+
+      <div class="testimonial-card">
+        <p>
+          “A melhor experiência que já tivemos com uma agência digital.”
+        </p>
+        <h4>— Mariana Costa</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>
+          “O site ficou extremamente moderno e profissional.”
+        </p>
+        <h4>— Lucas Fernandes</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>
+          “Equipe criativa, rápida e extremamente talentosa.”
+        </p>
+        <h4>— Rafael Mendes</h4>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section">
+
+    <div class="section__title">
+      <h2>Contato</h2>
+      <div class="section__line"></div>
+    </div>
+
+    <div class="contact">
+
+      <div class="contact__info">
+
+        <h3>Vamos criar algo incrível?</h3>
+
+        <p>Fortaleza - CE</p>
+        <p>(88) 99963-57856</p>
+        <p>contato@agenciacriativa.com</p>
+
+      </div>
+
+      <form class="contact__form">
+
+        <input type="text" placeholder="Seu nome" required>
+
+        <input type="email" placeholder="Seu e-mail" required>
+
+        <textarea placeholder="Sua mensagem" required></textarea>
+
+        <button type="submit" class="button button--primary">
+          Enviar Mensagem
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <p>© 2026 Agência Criativa Web</p>
+    <p>Criado por Rennaly Sousa</p>
+
+  </footer>
 
 </body>
 </html>
