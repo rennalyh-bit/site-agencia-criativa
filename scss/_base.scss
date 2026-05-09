@@ -1,0 +1,32 @@
+@use 'variaveis' as *;
+
+// ========================================
+// RESET
+// ========================================
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+// ========================================
+// BODY
+// ========================================
+
+body {
+  background: $cor-fundo;
+  color: $cor-branca;
+  font-family: $fonte-principal;
+  overflow-x: hidden;
+}
+
+// ========================================
+// IMAGENS
+// ========================================
+
+img {
+  width: 100%;
+  display: block;
+}

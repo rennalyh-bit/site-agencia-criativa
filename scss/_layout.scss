@@ -1,0 +1,349 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// ========================================
+// BACKGROUND GLOW
+// ========================================
+
+.background-glow {
+
+  position: fixed;
+
+  width: 50rem;
+  height: 15rem;
+
+  border-radius: 50%;
+
+  filter: blur(250px);
+
+  z-index: -1;
+
+  &--left {
+    background: $cor-primaria;
+    top: -16%;
+    left: -25%;
+  }
+
+  &--right {
+    background: $cor-secundaria;
+    bottom: -16%;
+    right: -25%;
+  }
+}
+
+// ========================================
+// SECTION
+// ========================================
+
+.section {
+  padding: 7rem 8%;
+}
+
+// ========================================
+// HEADER
+// ========================================
+
+.header {
+
+  width: 100%;
+  padding: 1.5rem 8%;
+
+  @include flex-center;
+
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+
+  background: rgba(0,0,0,0.3);
+
+  backdrop-filter: blur(15px);
+
+  z-index: 1000;
+
+  &__logo {
+
+    font-family: $fonte-logo;
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    span {
+      color: $cor-primaria;
+    }
+  }
+
+  &__menu {
+
+    display: flex;
+    gap: 2rem;
+
+    list-style: none;
+
+    a {
+
+      color: $cor-branca;
+
+      text-decoration: none;
+
+      transition: $transicao;
+
+      &:hover {
+        color: $cor-primaria;
+        text-shadow: 0 0 10px $cor-primaria;
+      }
+    }
+  }
+}
+
+// ========================================
+// HERO
+// ========================================
+
+.hero {
+
+  min-height: 100vh;
+
+  @include flex-center;
+
+  padding: 8rem 8%;
+
+  &__content {
+
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  &__text,
+  &__image {
+    flex: 1;
+  }
+
+  &__title {
+
+    font-size: 4rem;
+    line-height: 1.1;
+
+    margin-bottom: 1.5rem;
+
+    span {
+      color: $cor-primaria;
+
+      text-shadow:
+      0 0 25px rgba(0,247,255,0.6);
+    }
+  }
+
+  &__description {
+
+    color: $cor-cinza;
+
+    margin-bottom: 2rem;
+
+    line-height: 1.8;
+
+    max-width: 37rem;
+  }
+
+  &__buttons {
+
+    display: flex;
+    gap: calc($espacamento-padrao / 2);
+    flex-wrap: wrap;
+  }
+
+  &__image img {
+
+    max-width: 34rem;
+
+    border-radius: 30px;
+
+    box-shadow:
+      0 0 40px rgba(255,0,212,0.35);
+  }
+}
+
+// ========================================
+// ABOUT
+// ========================================
+
+.about {
+
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+
+  flex-wrap: wrap;
+
+  &__text,
+  &__image {
+    flex: 1;
+  }
+
+  &__text p {
+
+    margin-bottom: 2rem;
+
+    line-height: 1.8;
+  }
+
+  &__image img {
+
+    border-radius: 25px;
+
+    box-shadow:
+      0 0 100px rgba(0,247,255,0.25);
+  }
+
+  &__cards {
+
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+}
+
+// ========================================
+// SERVICES
+// ========================================
+
+.services {
+
+  display: grid;
+
+  grid-template-columns:
+  repeat(auto-fit, minmax(18rem, 1fr));
+
+  gap: 2rem;
+}
+
+// ========================================
+// TESTIMONIALS
+// ========================================
+
+.testimonials {
+
+  display: grid;
+
+  grid-template-columns:
+  repeat(auto-fit, minmax(18rem, 1fr));
+
+  gap: 2rem;
+}
+
+// ========================================
+// CONTACT
+// ========================================
+
+.contact {
+
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+
+  &__info,
+  &__form {
+    flex: 1;
+  }
+
+  &__info {
+
+    h3 {
+
+      font-size: 2rem;
+
+      margin-bottom: 2rem;
+
+      color: $cor-primaria;
+    }
+
+    p {
+
+      margin-bottom: 1rem;
+
+      color: $cor-cinza;
+    }
+  }
+
+  &__form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    input,
+    textarea {
+
+      padding: 1rem;
+
+      border-radius: 15px;
+
+      border:
+      1px solid rgba(255,255,255,0.1);
+
+      background:
+      rgba(255,255,255,0.05);
+
+      color: white;
+
+      outline: none;
+    }
+
+    textarea {
+
+      min-height: 10rem;
+
+      resize: none;
+    }
+  }
+}
+
+// ========================================
+// FOOTER
+// ========================================
+
+.footer {
+
+  padding: 2rem;
+
+  text-align: center;
+
+  border-top:
+  1px solid rgba(255,255,255,0.1);
+
+  color: #bdbdbd;
+}
+
+// ========================================
+// RESPONSIVIDADE
+// ========================================
+
+@media (max-width: 900px) {
+
+  .hero__content,
+  .about,
+  .contact {
+
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .header {
+
+    flex-direction: column;
+
+    gap: 1rem;
+  }
+
+  .hero__buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hero__title {
+    font-size: 2.3rem;
+  }
+}

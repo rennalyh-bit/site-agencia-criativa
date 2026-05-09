@@ -1,0 +1,37 @@
+@use 'variaveis' as *;
+
+// ========================================
+// FLEX CENTRALIZADO
+// ========================================
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// ========================================
+// BOTÃO PADRÃO
+// ========================================
+
+@mixin botao-padrao {
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: $transicao;
+}
+
+// ========================================
+// CARD PADRÃO
+// ========================================
+
+@mixin card-glass {
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 25px;
+}
